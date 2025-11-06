@@ -1,0 +1,1 @@
+<img src="{{ asset('assets/images/Dedy.png') }}" alt="logo" {{ $attributes }}>
